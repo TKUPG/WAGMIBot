@@ -1,0 +1,24 @@
+{
+  "name": "wagmibot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ccxt": "^4.4.98",
+    "dotenv": "^17.2.1"
+  },
+  "devDependencies": {
+    "@aave/core-v3": "1.17",
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@openzeppelin/contracts": "4.9",
+    "@uniswap/v3-periphery": "1.4",
+    "ethers": "^5.8.0",
+    "hardhat": "^2.26.2"
+  }
+}
